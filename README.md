@@ -31,10 +31,10 @@ You should add some examples that shows what the check should allow and/or disal
 When you get positive feedback you may implement your check. Before you implement a custom Sniff,
 it is a good idea to check if there perhaps already exists a Sniff that accomplishes what you want.
 Unfortunatly there is no single documentation that shows all available Sniffs.
-A good starting point may be https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties or having a
+A good starting point may be https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties or having a
 look at the implemented Sniffs by name or searching after the required token in the sourcecode (for example T_FUNCTION).
 If there is no other way you may implement your own sniff by following this guide:
-https://github.com/squizlabs/PHP_CodeSniffer/wiki/Coding-Standard-Tutorial
+https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Coding-Standard-Tutorial
 
 After you added your sniff, you can run phpcs through the provided script in `tests/run-manually.sh` and check if it works
 and outputs the correct issues for test-files.
